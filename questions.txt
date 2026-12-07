@@ -1,0 +1,10 @@
+How many elements are in the periodic table?|116|117|118|119|3
+Which animal lays the largest eggs?|Whale|Crocodile|Elephant|Ostrich|4
+What is the most abundant gas in Earth's atmosphere?|Nitrogen|Oxygen|Carbon Dioxide|Hydrogen|1
+How many bones are in the human body?|206|207|208|209|1
+Which planet is known as the Red Planet?|Venus|Mars|Jupiter|Saturn|2
+Who invented the telephone?|Thomas Edison|Alexander Graham Bell|Newton|Einstein|2
+What is the capital of India?|Mumbai|Chennai|New Delhi|Kolkata|3
+Which language is used for Android development?|Java|HTML|CSS|SQL|1
+What is the largest ocean in the world?|Indian Ocean|Atlantic Ocean|Arctic Ocean|Pacific Ocean|4
+Which is the smallest prime number?|0|1|2|3|3
